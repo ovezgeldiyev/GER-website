@@ -1,0 +1,231 @@
+// 1450px
+@include xxxxlg-xxxxxlg {
+  // @include hero-xxxxlg-xxxxxlg;
+}
+// 1380px
+@include xxxlg-xxxxlg {
+  // @include hero-xxxlg-xxxxlg;
+}
+// 1250px
+@include xlg-xxlg-extra {
+  // @include hero-xlg-xxlg-extra;
+}
+// 1180px
+@include xlg-xxlg {
+  .auto__container {
+    padding: 0 30px;
+  }
+  h2 {
+    &.big {
+      font-size: 45px;
+      line-height: 130%;
+    }
+  }
+  h3 {
+    &.big {
+      font-size: 34px;
+    }
+  }
+  p {
+    &.ex {
+      font-size: 22px;
+    }
+    &.xlg {
+      font-size: 24px;
+    }
+  }
+  .search {
+    display: none;
+  }
+  @include nav-xlg-xxlg;
+  @include ubanner-xlg-xxlg;
+  @include umodule-xlg-xxlg;
+  @include uaction-xlg-xxlg;
+  @include uhelp-xlg-xxlg;
+  @include ufacts-xlg-xxlg;
+  @include uinfo-xlg-xxlg;
+  @include uhighlights-xlg-xxlg;
+}
+// 1024px
+@include lg-xlg {
+  ::-webkit-scrollbar {
+    display: none;
+  }
+  h2 {
+    &.big {
+      font-size: 40px;
+    }
+  }
+  p {
+    &.ex {
+      font-size: 20px;
+    }
+    &.xlg {
+      font-size: 22px;
+    }
+  }
+  .basket {
+    &Link {
+      width: 100%;
+      max-width: unset;
+      margin: 0;
+      padding: 18px 0;
+      border-bottom: 1px solid #e6e6e6;
+      position: relative;
+      &::before {
+        position: absolute;
+        top: 50%;
+        right: 0;
+        width: 7px;
+        height: 7px;
+        border-top: 1px solid #414141;
+        border-right: 1px solid #414141;
+        content: "";
+        transform: translateY(-70%) rotate(45deg);
+      }
+      .basket__number {
+        width: 20px;
+        height: 20px;
+        margin-right: 10px;
+        span {
+          font-size: 12px;
+        }
+      }
+      b {
+        font-size: 20px;
+        line-height: 27px;
+      }
+    }
+  }
+  .lang {
+    margin: 30px 0 0 0;
+    position: static;
+    .dropMenu {
+      left: unset;
+      right: 0;
+      &__inner {
+        &::before {
+          left: unset;
+          right: 30px;
+        }
+      }
+      li {
+        margin-bottom: 0;
+      }
+      p {
+        &::before {
+          display: none;
+        }
+      }
+    }
+  }
+  @include header-lg-xlg;
+  @include nav-lg-xlg;
+  @include donate-lg-xlg;
+  @include uhero-lg-xlg;
+  @include footer-lg-xlg;
+  @include ubanner-lg-xlg;
+  @include uabout-lg-xlg;
+}
+// 930px
+@include md-lg {
+  @include uhero-md-lg;
+  @include ubanner-md-lg;
+  @include umodule-md-lg;
+  @include uaction-md-lg;
+  @include uhelp-md-lg;
+  @include ufacts-md-lg;
+  @include uinfo-md-lg;
+  @include ugallery-md-lg;
+  @include uhighlights-md-lg;
+  @include uabout-md-lg;
+  @include uquote-md-lg;
+}
+// 750px
+@include sm-md {
+  .auto__container {
+    padding: 0 20px;
+  }
+  h2 {
+    font-size: 30px;
+    line-height: 40px;
+    &.big {
+      font-size: 35px;
+    }
+  }
+  h3 {
+    &.big {
+      font-size: 30px;
+    }
+  }
+  p {
+    &.ex {
+      font-size: 18px;
+    }
+    &.xlg {
+      font-size: 18px;
+    }
+  }
+  @include donate-sm-md;
+  @include footer-sm-md;
+  @include ubanner-sm-md;
+  @include umodule-sm-md;
+  @include uhelp-sm-md;
+  @include ufacts-sm-md;
+  @include uinfo-sm-md;
+  @include uhighlights-sm-md;
+  @include uabout-sm-md;
+}
+// 650px
+@include sm-md-extra {
+  @include uaction-sm-md-extra;
+  @include ugallery-sm-md-extra;
+}
+// 540px
+@include xsm-sm {
+  h2 {
+    &.big {
+      font-size: 30px;
+    }
+  }
+  h3 {
+    &.big {
+      font-size: 25px;
+    }
+  }
+  p {
+    &.ex {
+      font-size: 15px;
+    }
+    &.xlg {
+      font-size: 16px;
+    }
+    &.lg {
+      font-size: 16px;
+    }
+  }
+  .ubutton {
+    font-size: 12px;
+    line-height: 15px;
+    padding: 8px 16px;
+  }
+  @include donate-xsm-sm;
+  @include footer-xsm-sm;
+  @include uhero-xsm-sm;
+  @include basket-xsm-sm;
+  @include uhelp-xsm-sm;
+  @include ufacts-xsm-sm;
+  @include uinfo-xsm-sm;
+  @include uhighlights-xsm-sm;
+  @include uabout-xsm-sm;
+  @include uquote-xsm-sm;
+}
+// 440px
+@include xxsm-xsm {
+  // @include hero-xxsm-xsm;
+}
+// 380px
+@include xxxsm-xxsm {
+  @include header-xxxsm-xxsm;
+  @include uaction-xxxsm-xxsm;
+}
